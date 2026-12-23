@@ -1,0 +1,41 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# AI assistant / local tooling
+.claude/
+CLAUDE.local.md
+
+# Netlify local state
+.netlify/
+
+# Dependencies & builds (if tooling is added later)
+node_modules/
+dist/
+build/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Scratch / temp
+tmp/
+temp/
+*.tmp
+*.bak
